@@ -1,5 +1,5 @@
 # ServerDeck
-
+https://github.com/JMBT666/servermanager/blob/main/.gitignore/ServerDeck%20Setup%200.1.0.exe
 **Enterprise Multi-Server Linux VPS Management, Cloud Automation & Static Blog Platform.**
 
 ServerDeck is an all-in-one desktop control plane built for sysadmins, DevOps engineers, and digital publishers. It combines an encrypted local credential vault, multi-tab SSH terminal, SFTP Monaco code editor, real-time server telemetry, 1-click LEMP/WordPress provisioning, and a multi-tenant static blog engine powered by Cloudflare Pages.
